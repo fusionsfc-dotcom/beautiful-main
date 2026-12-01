@@ -1,15 +1,20 @@
 {
   "buildCommand": "npm run build:prerender",
   "rewrites": [
-    { "source": "/((?!google1e502d49aef295fd\\.html|naver1a6afe75d8595789e27f2a852d0de8a4\\.html|[a-f0-9]{32}\\.txt|robots\\.txt|sitemap\\.xml|llms\\.txt).*)", "destination": "/index.html" }
+    { "source": "/:page(admin|my-consultations|my-results|my-reports){/}?", "destination": "/index.html" }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
         { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-Robots-Tag", "value": "index, follow" }
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    },
+    {
+      "source": "/:page(admin|my-consultations|my-results|my-reports){/}?",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex" }
       ]
     }
   ]

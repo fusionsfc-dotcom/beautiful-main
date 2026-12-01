@@ -137,7 +137,7 @@ export default function GlobalFooter() {
               </div>
 
               <div className="space-y-2 text-[#756A60] text-sm leading-relaxed">
-                <p>주소. 경기도 파주시 중양로 94-9 | 사업자 번호. 105-99-68667 | 대표. 이형석</p>
+                <p>주소. 경기도 파주시 중앙로 94-9 | 사업자 번호. 105-99-68667 | 대표. 이형석</p>
                 <p>Tel. 031-945-2000 | Fax. 031-944-1990</p>
               </div>
             </div>

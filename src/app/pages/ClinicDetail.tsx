@@ -911,6 +911,14 @@ export default function ClinicDetail() {
             <p className="text-[#756A60] leading-relaxed">
               {clinic.finalMessage.description}
             </p>
+            {(id === "post-surgery-recovery" || id === "chemotherapy-care") && (
+              <p className="mt-3 break-keep text-[#756A60] leading-relaxed">
+                {id === "post-surgery-recovery"
+                  ? "수술 후 입원을 준비하고 계시면 퇴원 예정일과 다음 외래 진료일을 확인해 주세요."
+                  : "항암치료 중 입원을 알아보신다면 다음 항암 일정과 외래 진료를 받으실 병원을 상담할 때 알려주세요."}{" "}
+                <Link to="/about#guide" className="font-semibold underline underline-offset-4">입원 절차와 필요 서류 보기</Link>
+              </p>
+            )}
           </div>
         )}
       </div>

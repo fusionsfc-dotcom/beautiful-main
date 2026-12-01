@@ -256,7 +256,7 @@ export default function About() {
         document.getElementById("about-tabs")?.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 100);
     }
-  }, [routerLocation.hash]);
+  }, [routerLocation.hash, routerLocation.key]);
 
   const aboutJsonLd = [
     {
@@ -271,13 +271,8 @@ export default function About() {
         "addressCountry": "KR",
         "addressRegion": "경기도",
         "addressLocality": "파주시",
-        "streetAddress": "중양로 94-9",
-        "postalCode": "10814",
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "37.7636",
-        "longitude": "126.7380",
+        "streetAddress": "중앙로 94-9",
+        "postalCode": "10933",
       },
       "hasMap": "https://map.naver.com/v5/search/%EB%B7%B0%ED%8B%B0%ED%92%80%ED%95%9C%EB%B0%A9%EB%B3%91%EC%9B%90",
       "openingHoursSpecification": [
@@ -404,8 +399,10 @@ function IntroSection() {
             암 이후의 건강한 삶까지 만드는 공간
           </p>
           <p className="text-sm text-white/75 mb-8 lg:mb-10 leading-relaxed max-w-2xl mx-auto">
-            뷰티풀한방병원은 국립암센터(일산)에서 차량 15분 거리의 경기도 파주시
-            암요양병원으로, 일산·고양·파주 지역 암환자의 면역과 체력 회복을 돕습니다.
+            뷰티풀한방병원은 국립암센터(일산)에서 차량으로 약 15분 거리에 있는 경기도 파주시
+            한방병원으로, 일산·고양·파주 지역 암 환자의 면역과 체력 회복을 돕습니다.
+            입원을 준비하신다면 퇴원 예정일과 다음 외래 진료일을 먼저 확인해 주세요.{" "}
+            <Link to="/about#guide" className="font-semibold text-white underline underline-offset-4">진료안내에서 입원 절차와 서류 확인하기</Link>
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
@@ -721,6 +718,10 @@ function LocationSection() {
         <h2 className="text-2xl font-semibold text-[#2F2A26] mb-6">
           찾아오시는 길
         </h2>
+        <p className="mb-4 break-keep text-[#6A5542] leading-relaxed">
+          일산 국립암센터에서 출발하실 때는 내비게이션 목적지를 ‘뷰티풀한방병원’ 또는 ‘파주시 중앙로 94-9’로 설정해 주세요.
+          차량으로 약 15분이 걸리며 출발 시각과 교통 상황에 따라 달라집니다.
+        </p>
         <div className="bg-[#EFE7DC] rounded-lg overflow-hidden mb-6">
           <iframe
             src="https://www.google.com/maps?q=경기도+파주시+중앙로+94-9&output=embed"
@@ -837,6 +838,10 @@ function GuideSection() {
         <h2 className="text-2xl font-semibold text-[#2F2A26] mb-6">
           입원 절차 안내
         </h2>
+        <p className="mb-5 break-keep text-[#6A5542] leading-relaxed">
+          퇴원 후 바로 입원을 원하시면 퇴원 예정일을, 항암·방사선치료를 위해 통원 중이시면 다음 외래 진료일을 알려주세요.
+          준비할 서류와 입원 가능 여부는 <a href="tel:031-945-2000" className="font-semibold underline underline-offset-4">031-945-2000</a>으로 문의하실 수 있습니다.
+        </p>
         <div className="grid md:grid-cols-4 gap-4">
           {[
             { step: "1", title: "상담 예약", desc: "전화 또는 온라인" },

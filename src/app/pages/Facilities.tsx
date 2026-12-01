@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router";
 import { 
   Bed, 
   Activity, 
@@ -195,6 +196,10 @@ function RoomsSection() {
         {/* 텍스트 40% */}
         <div className="lg:col-span-2">
           <h2 className="mb-6 text-[#6A5542]">편안한 입원 공간</h2>
+          <p className="mb-5 break-keep leading-relaxed text-[#756A60]">
+            아래 사진에서 1인실, 2인실, 3~4인실을 살펴보실 수 있습니다. 입원을 희망하는 날짜에 이용할 수 있는 병실과
+            병실료, 보호자 동반·면회 가능 여부는 <Link to="/reservation" className="font-semibold underline underline-offset-4">입원 상담</Link>에서 확인해 주세요.
+          </p>
           <div className="space-y-4">
             {features.map((feature, index) => (
               <div key={index} className="flex items-start gap-3">
