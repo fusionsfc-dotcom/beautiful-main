@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import SEOHead from "../../../components/seo/SEOHead";
 import StoryHero from "../../../components/intro/story/StoryHero";
 import CoreValuesBar from "../../../components/intro/story/CoreValuesBar";
 import JourneyStageCard from "../../../components/intro/story/JourneyStageCard";
@@ -9,13 +9,11 @@ import { journeyStages } from "../../../data/brandStoryData";
 export default function BrandStory() {
   return (
     <>
-      <Helmet>
-        <title>브랜드 스토리 & 철학 | Beautiful 뷰티풀 암요양병원</title>
-        <meta
-          name="description"
-          content="암은 절망이 아닌 새로운 시작입니다. 진단부터 치료·재발 관리까지, 뷰티풀 암요양병원이 환자의 여정 전 단계에서 함께합니다."
-        />
-      </Helmet>
+      <SEOHead
+        title="브랜드 스토리 & 철학 | Beautiful 뷰티풀 암요양병원"
+        description="암은 절망이 아닌 새로운 시작입니다. 진단부터 치료·재발 관리까지, 뷰티풀 암요양병원이 환자의 여정 전 단계에서 함께합니다."
+        ogUrl="https://www.btful.co.kr/intro/story"
+      />
 
       <div className="bg-[#F8F3EA] min-h-screen">
         {/* Section 1 — 히어로 */}

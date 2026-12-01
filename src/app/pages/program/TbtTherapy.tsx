@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import SEOHead from "../../../components/seo/SEOHead";
 import TbtHero from "../../../components/program/tbt/TbtHero";
 import TbtBenefitsBar from "../../../components/program/tbt/TbtBenefitsBar";
 import WhyTbtSection from "../../../components/program/tbt/WhyTbtSection";
@@ -11,13 +11,11 @@ import QuickActionsTriple from "../../../components/program/tbt/QuickActionsTrip
 export default function TbtTherapy() {
   return (
     <>
-      <Helmet>
-        <title>턱관절 균형 요법 (TBT) | Beautiful 뷰티풀 암요양병원</title>
-        <meta
-          name="description"
-          content="TBT(턱관절 균형 요법) — 턱관절 균형을 바로잡아 항암 중 나타나는 이명·통증·불면증·소화 문제를 함께 개선합니다. TBA + CBA + 추나요법으로 전신 균형을 회복합니다."
-        />
-      </Helmet>
+      <SEOHead
+        title="턱관절 균형 요법 (TBT) | Beautiful 뷰티풀 암요양병원"
+        description="TBT(턱관절 균형 요법) — 턱관절 균형을 바로잡아 항암 중 나타나는 이명·통증·불면증·소화 문제를 함께 개선합니다. TBA + CBA + 추나요법으로 전신 균형을 회복합니다."
+        ogUrl="https://www.btful.co.kr/program/tbt"
+      />
 
       <div className="bg-[#F8F3EA] min-h-screen">
         {/* Section 1 — 히어로 (영상 모달 포함) */}

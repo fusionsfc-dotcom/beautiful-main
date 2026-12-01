@@ -1,5 +1,5 @@
 import { useParams, Navigate, Link } from "react-router";
-import { Helmet } from "react-helmet-async";
+import SEOHead from "../../../../components/seo/SEOHead";
 import { getTreatmentBySlug } from "../../../../data/treatments";
 import { getCategoryColor } from "../../../../lib/treatmentColors";
 import TreatmentHero from "../../../../components/treatment-detail/TreatmentHero";
@@ -66,10 +66,11 @@ export default function TreatmentDetail() {
 
   return (
     <>
-      <Helmet>
-        <title>{data.title.replace(/\n/g, " ")} | Beautiful 뷰티풀 암요양병원</title>
-        <meta name="description" content={data.subtitle.length > 0 ? data.subtitle.join(" ") : `${data.title} | 뷰티풀한방병원`} />
-      </Helmet>
+      <SEOHead
+        title={`${data.title.replace(/\n/g, " ")} | Beautiful 뷰티풀 암요양병원`}
+        description={data.subtitle.length > 0 ? data.subtitle.join(" ") : `${data.title} | 뷰티풀한방병원`}
+        ogUrl={`https://www.btful.co.kr/program/integrated/${data.slug}`}
+      />
 
       <div className="bg-[#F8F3EA] min-h-screen">
         {/* Section 1 — 히어로 */}

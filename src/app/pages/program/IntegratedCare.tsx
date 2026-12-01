@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import SEOHead from "../../../components/seo/SEOHead";
 import IntegratedHero from "../../../components/program/integrated/IntegratedHero";
 import DifferentiationBar from "../../../components/program/integrated/DifferentiationBar";
 import SystemSectionHeader from "../../../components/program/integrated/SystemSectionHeader";
@@ -11,13 +11,11 @@ import { koreanTreatments, westernTreatments, dentalCares } from "../../../data/
 export default function IntegratedCare() {
   return (
     <>
-      <Helmet>
-        <title>통합 맞춤 치료 | Beautiful 뷰티풀 암요양병원</title>
-        <meta
-          name="description"
-          content="의사·치과·한의사가 함께 설계하는 의·치·한 3과 협진 항암관리 시스템. 항암 치료의 효과를 높이고, 회복을 앞당깁니다."
-        />
-      </Helmet>
+      <SEOHead
+        title="통합 맞춤 치료 | Beautiful 뷰티풀 암요양병원"
+        description="의사·치과·한의사가 함께 설계하는 의·치·한 3과 협진 항암관리 시스템. 항암 치료의 효과를 높이고, 회복을 앞당깁니다."
+        ogUrl="https://www.btful.co.kr/program/integrated"
+      />
 
       <div className="bg-[#F8F3EA] min-h-screen">
         {/* Section 1 — 히어로 */}

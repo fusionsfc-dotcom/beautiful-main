@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import SEOHead from "../../../components/seo/SEOHead";
 import { Heart } from "lucide-react";
 import NutritionHero from "../../../components/program/nutrition/NutritionHero";
 import NutritionCoreValues from "../../../components/program/nutrition/NutritionCoreValues";
@@ -11,13 +11,11 @@ import QuickActionsTriple from "../../../components/program/tbt/QuickActionsTrip
 export default function AntiCancerNutrition() {
   return (
     <>
-      <Helmet>
-        <title>항암 식단 & 영양 | Beautiful 뷰티풀 암요양병원</title>
-        <meta
-          name="description"
-          content="뷰티풀 한방병원은 자체 텃밭에서 직접 키운 유기농 식재료로 개인별 맞춤 항암 식단을 제공합니다. 한의사·영양사 협진 설계로 면역력을 높이고 체력을 회복합니다."
-        />
-      </Helmet>
+      <SEOHead
+        title="항암 식단 & 영양 | Beautiful 뷰티풀 암요양병원"
+        description="뷰티풀 한방병원은 자체 텃밭에서 직접 키운 유기농 식재료로 개인별 맞춤 항암 식단을 제공합니다. 한의사·영양사 협진 설계로 면역력을 높이고 체력을 회복합니다."
+        ogUrl="https://www.btful.co.kr/program/nutrition"
+      />
 
       <div className="bg-[#F8F3EA] min-h-screen">
         {/* Section 1 — 히어로 */}

@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import SEOHead from "../../components/seo/SEOHead";
 import WhyBeautifulCarousel from "../../components/home/WhyBeautifulCarousel";
 import HandwrittenReviews from "../../components/home/HandwrittenReviews";
@@ -11,27 +12,33 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="뷰티풀한방병원 | 국립암센터 근처 암요양병원 · 일산암요양병원 · 통합 암 면역 회복"
-        description="국립암센터(일산) 차량 15분, 경기도 파주·일산 암요양병원. 수술·항암·방사선 치료 후 면역과 체력 회복을 돕는 통합 암 면역 회복 전문 한방병원. 호텔형 입원실, 24시간 의료진 상주, 양·한·치과 통합진료."
-        keywords="암요양병원,국립암센터근처암요양병원,파주암요양병원,일산암요양병원,고양암요양병원,경기암요양병원,한방암치료,면역암치료,항암후관리,암회복,뷰티풀한방병원,국립암센터근처병원,통합암치료,암환자재활,암요양,항암부작용관리"
-        ogUrl="https://www.btful.co.kr/"
-        canonical="https://www.btful.co.kr/"
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "WebSite",
           "name": "뷰티풀한방병원",
           "alternateName": "Beautiful Korean Medicine Hospital",
-          "url": "https://www.btful.co.kr",
+          "url": "https://www.btful.co.kr/",
           "publisher": {
-            "@type": "Hospital",
-            "name": "뷰티풀한방병원",
-            "telephone": "031-945-2000",
+            "@id": "https://www.btful.co.kr/#hospital",
           },
         }}
       />
 
       {/* 페이지 본문 — 하단 여백은 공통 푸터(GlobalFooter)에서 처리 */}
       <div className="bg-[#F8F3EA]">
+        <section aria-labelledby="home-heading" className="mx-auto max-w-6xl px-5 pt-8 lg:px-8 lg:pt-12">
+          <h1 id="home-heading" className="text-2xl font-extrabold leading-tight text-[#2F2A26] sm:text-3xl lg:text-4xl">
+            일산 국립암센터 인근 암요양병원
+          </h1>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#6A5542] sm:text-base">
+            일산에서 암요양병원을 찾고 계신가요? 뷰티풀한방병원은 경기도 파주시 중양로 94-9에 있습니다.
+            암 수술 후 회복, 항암·방사선치료 중 관리, 입원과 재활 프로그램을 안내합니다.
+          </p>
+          <Link to="/about#location" className="mt-3 inline-block text-sm font-semibold text-[#6A5542] underline underline-offset-4">
+            병원 위치 확인하기
+          </Link>
+        </section>
+
         {/* 1. 왜 뷰티풀이어야 하나요? */}
         <section id="why">
           <WhyBeautifulCarousel />
