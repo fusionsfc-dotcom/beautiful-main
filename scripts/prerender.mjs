@@ -105,6 +105,14 @@ async function startServer(port) {
 async function prerender() {
   console.log("\n=== 프리렌더링 시작 ===\n");
 
+  const indexNowKey = process.env.INDEXNOW_KEY;
+  if (indexNowKey) {
+    if (!/^[a-f0-9]{32}$/.test(indexNowKey)) {
+      throw new Error("INDEXNOW_KEY must be a 32-character lowercase hexadecimal key");
+    }
+    writeFileSync(resolve(DIST_DIR, `${indexNowKey}.txt`), indexNowKey, "utf-8");
+  }
+
   const PORT = 4173;
   const server = await startServer(PORT);
 
